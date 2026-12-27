@@ -4,15 +4,6 @@
 
 `#кино` `#api` `#документация`
 
-## 🌐 Introduction
-
-EVLOEVFILM API Mirror is a premium proxy service for movie data with enhanced performance and reliability. Key benefits:
-
-- 🚀 Ultra-fast response times via lovable.app infrastructure
-- 🔒 Enterprise-grade security and encryption
-- 📡 99.9% uptime guarantee
-- 🌍 Global CDN for low-latency worldwide access
-
 ## 🚀 Quick Start
 
 ### Local Development
